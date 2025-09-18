@@ -1,0 +1,10 @@
+ai-code-reviewer/
+│── src/
+│   ├── review.py
+│   ├── ai_client.py
+│   └── github_commenter.py
+│── .github/
+│   └── workflows/
+│       └── pr-review.yml
+│── requirements.txt
+│── README.md
